@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohith S | Computer Science & AI Engineer | Portfolio</title>
+    <meta name="description" content="Portfolio of Rohith S - B.E. Computer Science & AI Engineer specializing in Computer Vision, Machine Learning, Embedded IoT, Enterprise Web Platforms, and Systems Programming.">
+    <meta name="keywords" content="Rohith S, Software Engineer, AI Engineer, Computer Vision, Drishti Shravya, Mysuru, Portfolio, React, Python, Machine Learning">
+    <meta name="author" content="Rohith S">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Rohith S | Computer Science & AI Engineer">
+    <meta property="og:description" content="Full-stack AI, Embedded Systems, and Web Engineering Portfolio of Rohith S featuring 30+ GitHub projects and Capstone Drishti-Shravya.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Interactive Background Canvas (Mouse-reactive Particle Mesh) -->
+    <canvas id="bgCanvas"></canvas>
+    <div class="ambient-glow" id="ambientGlow"></div>
+
+    <!-- Custom Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-accent">&lt;</span>R O H I T H _ S<span class="brand-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#capstone" class="nav-link">Capstone AI</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects <span class="nav-badge">30</span></a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="mailto:rxhiths03@gmail.com" class="btn btn-sm btn-primary">
+                    <i class="fa-solid fa-paper-plane"></i> Hire Me
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span> Open to Software & AI Engineering Roles
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="text-gradient">Rohith S</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    Computer Science & AI Engineer
+                </h2>
+                <p class="hero-description">
+                    B.E. Computer Science Graduate (2025) specializing in <strong class="highlight-text">Computer Vision</strong>, <strong class="highlight-text">Embedded IoT Platforms</strong>, <strong class="highlight-text">Machine Learning</strong>, and <strong class="highlight-text">Full-Stack Enterprise Applications</strong>. Creator of 30+ open-source engineering repositories.
+                </p>
+
+                <div class="hero-meta">
+                    <div class="meta-item"><i class="fa-solid fa-location-dot"></i> Mysuru, India</div>
+                    <div class="meta-item"><i class="fa-solid fa-graduation-cap"></i> VVCE (CGPA: 7.5)</div>
+                    <div class="meta-item"><i class="fa-solid fa-building"></i> Ex-Intern @ L&T TS</div>
+                </div>
+
+                <div class="hero-ctas">
+                    <a href="#capstone" class="btn btn-primary btn-glow">
+                        <i class="fa-solid fa-eye"></i> Explore Capstone AI
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fa-solid fa-folder-open"></i> Browse 30 Projects
+                    </a>
+                    <a href="https://github.com/RohithS03" target="_blank" rel="noopener" class="btn btn-icon" title="GitHub Profile">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/rxhith-s03" target="_blank" rel="noopener" class="btn btn-icon" title="LinkedIn Profile">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <!-- 3D Mouse Parallax Card -->
+                <div class="glass-card hero-card" id="heroCard">
+                    <div class="card-glow-bg"></div>
+                    <div class="hero-card-header">
+                        <div class="profile-avatar">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Rohith S</h3>
+                            <p>B.E. CSE (2021 – 2025)</p>
+                        </div>
+                        <span class="status-pill"><i class="fa-solid fa-circle"></i> Active</span>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="30">30+</span>
+                            <span class="stat-label">GitHub Repos</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="2">2</span>
+                            <span class="stat-label">Internships</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-count="1">1</span>
+                            <span class="stat-label">AICDMD Paper</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Code Quality</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-tech-pills">
+                        <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tech-pill"><i class="fa-brands fa-react"></i> React</span>
+                        <span class="tech-pill"><i class="fa-solid fa-microchip"></i> ESP32</span>
+                        <span class="tech-pill"><i class="fa-solid fa-brain"></i> OpenCV</span>
+                        <span class="tech-pill"><i class="fa-brands fa-aws"></i> AWS IoT</span>
+                        <span class="tech-pill"><i class="fa-solid fa-database"></i> SQL</span>
+                        <span class="tech-pill"><i class="fa-solid fa-code"></i> C/C++</span>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <span><i class="fa-solid fa-envelope"></i> rxhiths03@gmail.com</span>
+                        <span><i class="fa-solid fa-phone"></i> +91 73385 64003</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capstone Spotlight: DRISHTI SHRAVYA -->
+    <section class="section capstone-section" id="capstone">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-trophy"></i> Final Year Capstone Project (2024 – 2025)</span>
+                <h2 class="section-title">DhrishtiShravya : <span class="text-gradient">Vision & Sound</span></h2>
+                <p class="section-subtitle">Multimodal AI-Powered Assistive Navigation & Accessibility Platform for Visually & Hearing Impaired Individuals</p>
+            </div>
+
+            <div class="capstone-wrapper glass-card">
+                <div class="capstone-badge-banner">
+                    <span class="banner-chip"><i class="fa-solid fa-award"></i> AICDMD-2025 Paper Presentation Award</span>
+                    <span class="banner-chip"><i class="fa-solid fa-camera"></i> Spatial Computer Vision</span>
+                    <span class="banner-chip"><i class="fa-solid fa-volume-high"></i> Audio Feedback Engine</span>
+                </div>
+
+                <div class="capstone-grid">
+                    <div class="capstone-details">
+                        <h3 class="capstone-heading">Empowering Independent Mobility Through Real-Time AI</h3>
+                        <p class="capstone-text">
+                            Designed and engineered an assistive computer vision system enabling visually impaired users to navigate surrounding environments through spatial audio guidance, hazard detection, printed text reading (OCR), and drowsiness monitoring.
+                        </p>
+
+                        <div class="capstone-features">
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-eye"></i></div>
+                                <div>
+                                    <h4>Low-Latency Spatial Frame Analysis</h4>
+                                    <p>OpenCV image-processing pipeline for real-time frame enhancement and continuous camera input processing.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-cube"></i></div>
+                                <div>
+                                    <h4>Haar Cascade & Object Detection</h4>
+                                    <p>Identifies everyday obstacles, hazards, and indoor items with contextual audio alerts for safe navigation.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-file-lines"></i></div>
+                                <div>
+                                    <h4>Tesseract OCR & Speech Engine</h4>
+                                    <p>Extracts printed text from books, signs, and documents, converting visual content into clear audio narration.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-face-smile"></i></div>
+                                <div>
+                                    <h4>Dlib Eye Aspect Ratio (EAR) Monitoring</h4>
+                                    <p>Dual-engine drowsiness and fatigue detection pipeline for personal safety and driver alert systems.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="capstone-tech-stack">
+                            <span>Tech Stack:</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">dlib</span>
+                            <span class="tag">Haar Cascade</span>
+                            <span class="tag">Tesseract OCR</span>
+                            <span class="tag">Pyttsx3 TTS</span>
+                        </div>
+
+                        <div class="capstone-actions">
+                            <a href="https://github.com/RohithS03/dhrishti-shravya" target="_blank" rel="noopener" class="btn btn-primary">
+                                <i class="fa-brands fa-github"></i> View Repository
+                            </a>
+                            <button class="btn btn-secondary" onclick="openCapstoneDemoModal()">
+                                <i class="fa-solid fa-play"></i> Interactive Simulator
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="capstone-interactive-box">
+                        <div class="sim-header">
+                            <span class="sim-title"><i class="fa-solid fa-microchip"></i> System Architecture Simulator</span>
+                            <span class="sim-status"><i class="fa-solid fa-circle"></i> Live Pipeline</span>
+                        </div>
+
+                        <!-- Interactive Simulator Tabs -->
+                        <div class="sim-nav">
+                            <button class="sim-tab active" onclick="switchSimTab('vision')">Vision Detection</button>
+                            <button class="sim-tab" onclick="switchSimTab('ocr')">OCR Reader</button>
+                            <button class="sim-tab" onclick="switchSimTab('ear')">EAR Drowsiness</button>
+                        </div>
+
+                        <div class="sim-body" id="simVision">
+                            <div class="sim-screen">
+                                <div class="sim-bounding-box box-1">
+                                    <span class="box-label">Chair [Conf: 0.94]</span>
+                                </div>
+                                <div class="sim-bounding-box box-2">
+                                    <span class="box-label">Obstacle: 1.2m</span>
+                                </div>
+                                <div class="sim-audio-wave">
+                                    <i class="fa-solid fa-volume-high"></i> Spatial Alert: "Chair detected 1.2 meters ahead"
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sim-body hidden" id="simOCR">
+                            <div class="sim-screen ocr-screen">
+                                <div class="ocr-text-sample">
+                                    "Caution: Wet floor ahead. Proceed with safety."
+                                </div>
+                                <div class="sim-audio-wave active">
+                                    <i class="fa-solid fa-bullhorn"></i> TTS Engine: Reading extracted sign text...
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sim-body hidden" id="simEAR">
+                            <div class="sim-screen ear-screen">
+                                <div class="ear-metric">
+                                    <span>Eye Aspect Ratio (EAR):</span>
+                                    <strong class="text-accent">0.18 (Normal > 0.25)</strong>
+                                </div>
+                                <div class="alert-banner">
+                                    <i class="fa-solid fa-triangle-exclamation"></i> DROWSINESS ALERT DETECTED
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Experience Section -->
+    <section class="section experience-section" id="experience">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Professional Work</span>
+                <h2 class="section-title">Internship <span class="text-gradient">Experience</span></h2>
+                <p class="section-subtitle">Hands-on software engineering and AI implementation in industrial environments</p>
+            </div>
+
+            <div class="timeline">
+                <!-- L&T TS Internship -->
+                <div class="timeline-item glass-card">
+                    <div class="timeline-marker">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="company-name">L&T Technological Services</h3>
+                                <h4 class="role-title">Software Engineering Intern — Digital Products & Services</h4>
+                            </div>
+                            <div class="timeline-date">
+                                <i class="fa-regular fa-calendar"></i> 02/2025 – 05/2025 | Mysuru
+                            </div>
+                        </div>
+                        <p class="experience-desc">
+                            Architected and developed an enterprise end-to-end IoT environmental monitoring platform from edge device telemetry to cloud dashboard analytics.
+                        </p>
+                        <ul class="experience-bullets">
+                            <li>Architected an end-to-end IoT platform securely streaming real-time temperature/humidity data from ESP32 edge devices to AWS IoT Core via MQTT protocol.</li>
+                            <li>Engineered encrypted device authentication using X.509 certificates and AWS IoT policies for secure hardware-to-cloud communication.</li>
+                            <li>Developed RESTful backend APIs in .NET Web API and integrated AWS DynamoDB for scalable storage and historical telemetry analysis.</li>
+                            <li>Designed a ReactJS analytics dashboard featuring live sensor monitoring, historical trend charts, and cloud-synchronized threshold alerts.</li>
+                            <li>Implemented modular cloud architecture supporting user management and horizontal scaling across multiple IoT devices.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">Arduino IDE</span>
+                            <span class="tag">AWS IoT Core</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">DynamoDB</span>
+                            <span class="tag">ReactJS</span>
+                            <span class="tag">.NET Web API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dotch Endeavours Internship -->
+                <div class="timeline-item glass-card">
+                    <div class="timeline-marker">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="company-name">Dotch Endeavours Pvt Ltd</h3>
+                                <h4 class="role-title">Intern — Python [AI / Machine Learning]</h4>
+                            </div>
+                            <div class="timeline-date">
+                                <i class="fa-regular fa-calendar"></i> 10/2024 – 02/2025 | Mysuru
+                            </div>
+                        </div>
+                        <p class="experience-desc">
+                            Built and optimized machine learning models for clinical diagnostics and healthcare predictive analytics.
+                        </p>
+                        <ul class="experience-bullets">
+                            <li>Built a machine learning pipeline for diabetes risk prediction using the PIMA Indians Diabetes Dataset (768 patient records & 8 clinical attributes).</li>
+                            <li>Performed feature engineering, data normalization, train-test splitting, and k-fold cross-validation to eliminate overfitting.</li>
+                            <li>Implemented Support Vector Machine (SVM) classifier and evaluated performance using standard classification metrics (Accuracy, Precision, Recall, F1-Score).</li>
+                            <li>Applied data preprocessing techniques to minimize false-positive predictions in healthcare diagnostics.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">NumPy</span>
+                            <span class="tag">SVM Classifier</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 30 Academic Projects Showcase -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-code-fork"></i> GitHub Engineering Portfolio</span>
+                <h2 class="section-title">Explore All <span class="text-gradient">30+ Projects</span></h2>
+                <p class="section-subtitle">Categorized repositories spanning AI, Web, Embedded IoT, Systems Programming, and Data Structures</p>
+            </div>
+
+            <!-- Search and Filter Bar -->
+            <div class="projects-controls glass-card">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="projectSearch" placeholder="Search projects by keyword, tech stack (e.g., OpenCV, React, Python, C++)..." aria-label="Search Projects">
+                </div>
+
+                <div class="filter-pills" id="filterPills">
+                    <button class="filter-btn active" data-category="all">All (30)</button>
+                    <button class="filter-btn" data-category="ai">AI & Machine Learning</button>
+                    <button class="filter-btn" data-category="web">Enterprise & Web</button>
+                    <button class="filter-btn" data-category="iot">Embedded IoT & Robotics</button>
+                    <button class="filter-btn" data-category="systems">Systems & Algorithms</button>
+                    <button class="filter-btn" data-category="labs">Practice Labs</button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects are populated dynamically by JavaScript script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Matrix -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Technical Core</span>
+                <h2 class="section-title">Skills & <span class="text-gradient">Competencies</span></h2>
+                <p class="section-subtitle">Comprehensive stack verified across internships, capstone project, and 30+ repositories</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <i class="fa-solid fa-code category-icon"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C / C++</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript / TypeScript</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C# (.NET)</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <i class="fa-solid fa-globe category-icon"></i>
+                        <h3>Web & Backend Frameworks</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">ReactJS</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Flask (Python API)</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">.NET Web API</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 82%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5 / CSS3 / Tailwind</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">RESTful APIs</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <i class="fa-solid fa-cloud-sun category-icon"></i>
+                        <h3>Databases, Cloud & IoT</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AWS IoT Core & DynamoDB</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">ESP32 & Arduino IDE</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MQTT Protocol & X.509</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Raspberry Pi</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <i class="fa-solid fa-microchip category-icon"></i>
+                        <h3>AI, Vision & Core Concepts</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">OpenCV & MediaPipe</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Scikit-learn & SVM</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Data Structures & Algorithms</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Object-Oriented Programming</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SDLC & Git Version Control</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Timeline -->
+    <section class="section education-section" id="education">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academic Background</span>
+                <h2 class="section-title">Education & <span class="text-gradient">Certifications</span></h2>
+                <p class="section-subtitle">Academic qualifications and professional certifications</p>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-column">
+                    <h3 class="column-title"><i class="fa-solid fa-university"></i> Education</h3>
+                    
+                    <div class="edu-card glass-card">
+                        <div class="edu-year">2021 – 2025</div>
+                        <h4 class="edu-degree">Bachelor of Engineering (B.E.) — Computer Science</h4>
+                        <div class="edu-institution">Vidyavardhaka College of Engineering, Mysuru</div>
+                        <div class="edu-score"><i class="fa-solid fa-star"></i> CGPA: <strong>7.5</strong></div>
+                        <p class="edu-details">Relevant Coursework: Data Structures, Algorithms, Computer Networks, Operating Systems, Software Engineering, Object-Oriented Programming, Database Management Systems, Artificial Intelligence.</p>
+                    </div>
+
+                    <div class="edu-card glass-card">
+                        <div class="edu-year">2019 – 2021</div>
+                        <h4 class="edu-degree">Pre-University (PCMC)</h4>
+                        <div class="edu-institution">Maharshi Pre University College, Mysuru</div>
+                        <div class="edu-score"><i class="fa-solid fa-percent"></i> Grade: <strong>70%</strong></div>
+                        <p class="edu-details">Relevant Coursework: Physics, Chemistry, Mathematics, and Computer Science.</p>
+                    </div>
+
+                    <div class="edu-card glass-card">
+                        <div class="edu-year">2019</div>
+                        <h4 class="edu-degree">Class X (CBSE)</h4>
+                        <div class="edu-institution">Maharshi Public School, Mysuru</div>
+                        <div class="edu-score"><i class="fa-solid fa-percent"></i> Grade: <strong>76%</strong></div>
+                    </div>
+                </div>
+
+                <div class="edu-column">
+                    <h3 class="column-title"><i class="fa-solid fa-certificate"></i> Certifications & Awards</h3>
+                    
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                        <div>
+                            <h4>Paper Presentation Award: Drishti Shravya</h4>
+                            <p>Annual International Conference on Data Science, Machine Learning and Blockchain Technology (AICDMD-2025).</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+                        <div>
+                            <h4>Artificial Intelligence Search Methods For Problem Solving</h4>
+                            <p>VTU - Centre for Online Education & IIT Madras.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+                        <div>
+                            <h4>Cloud Career Launchpad — Data Analyst Track</h4>
+                            <p>Google Cloud Program.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon"><i class="fa-solid fa-palette"></i></div>
+                        <div>
+                            <h4>Foundations of User Experience (UX) Design</h4>
+                            <p>Coursera Certification.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership & Custom PC Passion Section -->
+    <section class="section leadership-section" id="passions">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-users"></i> Leadership & Activities</span>
+                <h2 class="section-title">Leadership & <span class="text-gradient">Personal Projects</span></h2>
+                <p class="section-subtitle">Event coordination, community engagement, and hardware engineering</p>
+            </div>
+
+            <div class="passion-grid">
+                <div class="passion-card glass-card">
+                    <div class="passion-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3>Event Coordination & Campus Engagement</h3>
+                    <ul class="passion-bullets">
+                        <li><strong>Lead Organizer & Point of Contact (12/2024):</strong> Lenovo & Basik Marketing TEC Spartans at Mysuru.</li>
+                        <li><strong>Lead Coordinator & College Rep (06/2024):</strong> Microsoft Copilot & Generative AI Workshop.</li>
+                        <li>Promoted tech initiatives boosting student participation in AI, computer science, and gaming competitions across campus.</li>
+                    </ul>
+                </div>
+
+                <div class="passion-card glass-card">
+                    <div class="passion-icon"><i class="fa-solid fa-desktop"></i></div>
+                    <h3>Custom High-Performance Gaming PC Build</h3>
+                    <p class="passion-text">
+                        Designed and built a custom high-performance gaming PC in 2020, selecting components for optimal multitasking, cooling efficiency, and compute workload performance. Gained hands-on expertise in system installation, BIOS tuning, hardware troubleshooting, and thermal management.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Connect Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><i class="fa-solid fa-envelope"></i> Get In Touch</span>
+                <h2 class="section-title">Let's Work <span class="text-gradient">Together</span></h2>
+                <p class="section-subtitle">Open for full-stack web, AI/ML, and software engineering opportunities</p>
+            </div>
+
+            <div class="contact-wrapper glass-card">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for software engineering roles, research collaborations, or technical inquiries.</p>
+
+                        <div class="contact-details">
+                            <a href="mailto:rxhiths03@gmail.com" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">rxhiths03@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+917338564003" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-value">+91 73385 64003</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/rxhith-s03" target="_blank" rel="noopener" class="contact-item">
+                                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div>
+                                    <span class="contact-label">LinkedIn</span>
+                                    <span class="contact-value">linkedin.com/in/rxhith-s03</span>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/RohithS03" target="_blank" rel="noopener" class="contact-item">
+                                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                                <div>
+                                    <span class="contact-label">GitHub</span>
+                                    <span class="contact-value">github.com/RohithS03</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Mysuru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="4" required placeholder="Hello Rohith, I'd like to discuss a software engineering opportunity..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span>&lt;R O H I T H _ S /&gt;</span> — B.E. Computer Science & AI Engineer
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Rohith S. Designed with Vanilla CSS & WebGL Canvas.
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/RohithS03" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/rxhith-s03" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:rxhiths03@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Popup Modal -->
+    <div class="modal-backdrop" id="projectModal">
+        <div class="modal-card glass-card">
+            <button class="modal-close" onclick="closeProjectModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="modal-category" id="modalCategory">Category</span>
+                <h3 class="modal-title" id="modalTitle">Project Title</h3>
+            </div>
+            <div class="modal-body">
+                <p id="modalDescription">Detailed description of the project.</p>
+                <div class="modal-tech" id="modalTech"></div>
+                <div class="modal-highlights">
+                    <h4>Key Highlights & Architecture</h4>
+                    <ul id="modalHighlightsList"></ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-primary" id="modalRepoBtn">
+                    <i class="fa-brands fa-github"></i> View GitHub Repository
+                </a>
+                <button class="btn btn-secondary" onclick="closeProjectModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
